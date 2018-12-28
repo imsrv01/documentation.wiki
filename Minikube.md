@@ -7,7 +7,7 @@ minikube version: v0.28.2
 
 
 Start minukube
-$ minikube start
+$ minikube start 
 
 Kubectl - command line utility to manage kubernetes cluster and applications
 
