@@ -2,6 +2,10 @@ Minukube version
 $ minikube version
 minikube version: v0.28.2
 
+
+
+
+
 Start minukube
 $ minikube start
 
