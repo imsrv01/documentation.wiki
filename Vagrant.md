@@ -14,29 +14,15 @@ $sudo vagrant plugin install vagrant-aws
 
 # Create Vagrant file
 
+# Start Vagrant
 
-# -*- mode: ruby -*-
-# vi: set ft=ruby :
+sudo vagrant up
 
-require 'vagrant-aws'
+# Login to VM
 
-Vagrant.configure("2") do |config|
-  config.vm.box = "dummy"
+ssh -i "imsrv01.pem" ec2-user@ec2-34-221-179-241.us-west-2.compute.amazonaws.com
 
-  config.vm.provider 'aws' do |aws, override|
-    aws.access_key_id = "AKIAIQSCDGJNVV2UDDRQ"
-    aws.secret_access_key = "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"
-    aws.keypair_name = "imsrv01"
 
-    aws.ami = "ami-036affea69a1101c9"
-    aws.region = "us-west-2"
-    aws.instance_type = "t2.micro"
-    aws.security_groups = ["default"]
-
-    override.ssh.username = "ec2-user"
-    override.ssh.private_key_path = "/home/imsrv01/.ssh/imsrv01.pem"
-  end
-end
 
 
 
