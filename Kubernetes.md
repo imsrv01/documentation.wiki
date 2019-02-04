@@ -1,3 +1,10 @@
+# Cluster information
+$kubectl cluster-info
+
+$kubectl get nodes
+
+$kubectl describe nodes
+
 # Namespaces
 $kubectl get namespaces
 
