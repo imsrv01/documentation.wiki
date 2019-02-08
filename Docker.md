@@ -22,6 +22,8 @@ Get logs for a running container
 
 `$ docker logs 8f22d6113aa2`
 
-Run docker, map port, assign a name to container.
+Run docker, map port, assign a name to container. 
 
-`$ docker run -d --name redisHostPort -p 6379:6379 redis:latest`
+`$ docker run -d --name redisHostPort -p 6379:6379 redis:latest` - Host port static
+
+`$ docker run -d --name redisDynamic -p 6379 redis:latest`  -- Host port dynamic
