@@ -28,6 +28,8 @@ Run docker, map port, assign a name to container.
 
 `$ docker run -d --name redisDynamic -p 6379 redis:latest`  -- Host port dynamic
 
+`$docker run -d --name my-production-running-app -e NODE_ENV=production -p 3000:3000 my-nodejs-app` - pass environment variable
+
 `$ docker run -d --name redisMapped -v /opt/docker/data/redis:/data redis` -- mount container directory(/data) to host directory (/opt/docker/data/redis)
 
 Get access to bash prompt inside container.
@@ -36,3 +38,6 @@ Get access to bash prompt inside container.
 
 `$ docker run ubuntu ps` - List processes running inside a container..
 
+Build docker image using docker file present in current folder.
+
+`$docker build -t webserver-image:v1 .`
