@@ -41,3 +41,8 @@ Get access to bash prompt inside container.
 Build docker image using docker file present in current folder.
 
 `$docker build -t webserver-image:v1 .`
+
+# Docker Networking
+`$docker network list`
+
+`$docker network inspect bridge`
