@@ -46,3 +46,11 @@ Build docker image using docker file present in current folder.
 `$docker network list`
 
 `$docker network inspect bridge`
+
+bridge driver - single host networking
+
+- creates an isolated network and switches that exists within a single host..
+
+` apt-get install bridge-utils`
+
+`brctl show`
