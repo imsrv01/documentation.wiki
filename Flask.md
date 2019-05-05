@@ -13,3 +13,5 @@ python3 -m venv venv
 . venv/bin/activate
 
 deactivate
+
+rm -rf <environment directory>
