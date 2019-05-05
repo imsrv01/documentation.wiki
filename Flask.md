@@ -15,3 +15,7 @@ python3 -m venv venv
 deactivate
 
 rm -rf <environment directory>
+
+pip3 list
+
+pip3 install -r requirements.txt
