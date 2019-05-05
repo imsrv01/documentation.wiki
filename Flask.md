@@ -6,3 +6,8 @@ pip3 --version
 
 pip3 install flask
 
+sudo apt-get install python3-venv
+
+python3 -m venv venv
+
+. venv/bin/activate
